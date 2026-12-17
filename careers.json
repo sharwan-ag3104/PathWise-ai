@@ -1,0 +1,113 @@
+{
+  "skills": [
+    "Python",
+    "Statistics",
+    "SQL",
+    "HTML & CSS",
+    "JavaScript",
+    "UI design",
+    "Networking",
+    "Linux",
+    "Problem solving",
+    "Testing",
+    "Spreadsheets",
+    "User research"
+  ],
+  "interests": [
+    "Predict trends",
+    "Explore data",
+    "Build websites",
+    "Create visuals",
+    "Understand users",
+    "Protect systems",
+    "Investigate issues",
+    "Find bugs",
+    "Explain insights"
+  ],
+  "roles": [
+    {
+      "name": "Data Scientist",
+      "skills": [
+        "Python",
+        "Statistics",
+        "SQL"
+      ],
+      "interests": [
+        "Predict trends",
+        "Explore data"
+      ],
+      "work": "Use data to build and evaluate predictive models.",
+      "task": "Predict weekly sales from sample data and compare predictions with actual sales."
+    },
+    {
+      "name": "Web Developer",
+      "skills": [
+        "HTML & CSS",
+        "JavaScript",
+        "Problem solving"
+      ],
+      "interests": [
+        "Build websites",
+        "Create visuals"
+      ],
+      "work": "Build interactive websites that work across devices.",
+      "task": "Build a responsive college events page with a search filter."
+    },
+    {
+      "name": "UI/UX Designer",
+      "skills": [
+        "UI design",
+        "User research",
+        "HTML & CSS"
+      ],
+      "interests": [
+        "Create visuals",
+        "Understand users"
+      ],
+      "work": "Design interfaces around how people use them.",
+      "task": "Sketch a timetable app and ask two classmates to try finding a lecture."
+    },
+    {
+      "name": "Cybersecurity Analyst",
+      "skills": [
+        "Networking",
+        "Linux",
+        "Problem solving"
+      ],
+      "interests": [
+        "Protect systems",
+        "Investigate issues"
+      ],
+      "work": "Review alerts and help keep systems secure.",
+      "task": "Review fictional login records and summarize unusual activity."
+    },
+    {
+      "name": "QA Engineer",
+      "skills": [
+        "Testing",
+        "Problem solving",
+        "JavaScript"
+      ],
+      "interests": [
+        "Find bugs",
+        "Investigate issues"
+      ],
+      "work": "Check software behaviour and document defects.",
+      "task": "Write five test cases for a signup form and record expected and actual results."
+    },
+    {
+      "name": "Data Analyst",
+      "skills": [
+        "Spreadsheets",
+        "SQL",
+        "Statistics"
+      ],
+      "interests": [
+        "Explore data",
+        "Explain insights"
+      ],
+      "work": "Summarize data to answer practical questions.",
+      "task": "Chart monthly attendance using fictional records and explain two patterns."
+    }
+  ]
+}

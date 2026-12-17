@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pathwise | AI Career Guidance System</title>
+<link rel="stylesheet" href="/static/style.css">
+<body>
+<header><nav><strong><svg width="37" height="37" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#6246da"/><path fill="white" d="M31 9L24 24 9 31 16 16Z"/><circle cx="20" cy="20" r="3" fill="#6246da"/></svg>Pathwise</strong><button onclick="document.querySelector('dialog').showModal()">ⓘ &nbsp; How it works</button></nav></header>
+<main>
+<section>
+<svg aria-hidden="true" viewBox="0 0 390 170" preserveAspectRatio="xMaxYMax meet">
+<circle cx="266" cy="85" r="61" fill="#fff4ce"/>
+<path fill="#ffffffbb" d="M50 66q0-12 14-12a16 16 0 0131 1q15-1 15 11ZM310 46q0-9 11-9a12 12 0 0123 0q12 0 12 9Z"/>
+<path fill="#b9b3fa" d="M0 170L132 70 215 145 340 65 410 126V170"/>
+<path fill="#8978eb" d="M86 170L230 57 390 170"/>
+<path fill="#6149ce" d="M230 57L268 150 390 170Z"/>
+<path stroke="#32276c" stroke-width="3" d="M230 59V15"/><path fill="#fc8253" d="M231 15l40 10-40 12"/>
+<path fill="#5341b2" d="M0 170Q75 104 196 143T390 95V170"/>
+<path fill="#382b89" d="M170 170Q291 102 390 151V170"/>
+<path fill="#ffdf9d" d="M229 58C150 109 325 92 213 125Q120 148 175 170H99Q65 144 198 118C314 94 145 110 229 58"/>
+<path fill="none" stroke="#514094" stroke-width="2" d="M135 32l8 5 9-7m13 20 6 4 7-6"/>
+</svg>
+<div><small>AI CAREER GUIDANCE SYSTEM</small><h1>Find your tech career</h1><p>Turn your skills and interests into a career plan.</p></div>
+</section>
+<article id="app" tabindex="-1"></article>
+<footer><span><button class="link" id="historyBtn">Saved reports</button></span><button class="link" id="reset">Start over ↻</button></footer>
+</main>
+<dialog><h2>How it works</h2><p>Pick skills you have practised, then choose activities you enjoy. Each of six roles has three skills and two interests.</p><p>A decision tree checks for matches in both groups first. Within each group, each matching skill adds 2 points and each interest adds 3. Ties share a rank.</p><p>This is a rule-based student project. The score measures overlap, not your chance of getting a job. Only saved reports are kept in the local database. Anyone using this app on this computer can see them.</p><button class="primary" onclick="this.parentElement.close()">Got it</button></dialog>
+<script id="catalog" type="application/json">{{ catalog|tojson }}</script>
+<script src="/static/app.js"></script>
+</body></html>
